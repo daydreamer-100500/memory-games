@@ -56,5 +56,13 @@
     "kind": "stress",
     "count": 76,
     "updated": "2026-11-28"
+  },
+  {
+    "slug": "english-3ag",
+    "title": "English 3A – 3G",
+    "emoji": "👪",
+    "kind": "pairs",
+    "count": 207,
+    "updated": "2026-11-28"
   }
 ]
