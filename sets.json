@@ -48,5 +48,13 @@
     "kind": "pairs",
     "count": 22,
     "updated": "2026-11-26"
+  },
+  {
+    "slug": "naholosy-2",
+    "title": "Наголоси 2",
+    "emoji": "🎯",
+    "kind": "stress",
+    "count": 76,
+    "updated": "2026-11-28"
   }
 ]
